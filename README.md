@@ -21,7 +21,8 @@
 
 <p align="center">
   <!-- Suggested asset path: docs/images/home.webp -->
-  <img src="docs/images/home.webp" alt="Lunar Launcher home screen" width="100%">
+ <img width="1919" height="1032" alt="image" src="https://github.com/user-attachments/assets/fb8f355d-962d-4e89-bd9e-40f2cc4cc08a" />
+
 </p>
 
 ---
@@ -63,7 +64,8 @@ Explore games through a dedicated catalogue and a home page designed to surface 
 - **Quick navigation:** Move between Home, Catalogue, Library, and Downloads from the main navigation.
 
 <p align="center">
-  <img src="docs/images/catalogue.webp" alt="Lunar Launcher game catalogue" width="100%">
+  <img width="1919" height="1032" alt="image" src="https://github.com/user-attachments/assets/3bc6e7c7-e400-49cd-adaf-c413a2d7b5af" />
+
 </p>
 
 ### Game Library
@@ -76,7 +78,8 @@ Keep your collection organized and make it easy to return to the games you have 
 - **Achievements:** Display achievement progress and unlocked achievements when supported by the game or its integration.
 
 <p align="center">
-  <img src="docs/images/game-details.webp" alt="Lunar Launcher game details and library information" width="100%">
+  
+
 </p>
 
 ### Torrent Downloads
@@ -90,7 +93,8 @@ Lunar Launcher includes a torrent-based download workflow with controls for choo
 - **Download management:** Access your download activity from the dedicated Downloads section.
 
 <p align="center">
-  <img src="docs/images/download-manager.webp" alt="Lunar Launcher download settings and selective file selection" width="100%">
+  <img width="1919" height="1033" alt="image" src="https://github.com/user-attachments/assets/c62ff933-d3d7-4c32-875a-6d994a416c52" />
+
 </p>
 
 > [!WARNING]
@@ -106,7 +110,8 @@ Gaming is better when your friends are part of it. Lunar Launcher brings social 
 - **Connected experience:** Bring social features alongside your game library and downloads.
 
 <p align="center">
-  <img src="docs/images/social.webp" alt="Lunar Launcher social and friends interface" width="100%">
+ <img width="1917" height="1036" alt="image" src="https://github.com/user-attachments/assets/bc6b5566-3f41-44fc-a772-711ed573898a" />
+
 </p>
 
 ---
@@ -117,7 +122,10 @@ A closer look at the Lunar Launcher experience.
 
 | Home | Game page |
 |:---:|:---:|
-| <img src="docs/images/home.webp" alt="Lunar Launcher home screen" width="100%"> | <img src="docs/images/game-details.webp" alt="Lunar Launcher game page" width="100%"> |
+| <img width="1911" height="1024" alt="image" src="https://github.com/user-attachments/assets/068a8eb5-8ead-4e74-9f8f-c482facbfd85" />
+
+ | <img width="1911" height="1024" alt="image" src="https://github.com/user-attachments/assets/e103dadf-be9e-4de3-9f9b-f3a419c3b3b3" />
+ |
 
 | Download settings | Social |
 |:---:|:---:|
